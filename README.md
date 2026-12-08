@@ -1,11 +1,11 @@
 # 👋 Hi, I'm Aman
 
-I turn fuzzy ideas into live products (quickly). Full-stack AI Builder.
+I build production LLM agents and the infrastructure they run on. I turn fuzzy ideas into live products, fast.
 
-Currently working as a Founding Engineer at [kay.ai](https://kay.ai)
+Founding AI Engineer at [kay.ai](https://kay.ai), where I own commercial-insurance LLM agents end to end, from the policy-checking engine to the agent harness.
 
-I have built multiple products in past 5 years. Raised $100K funding for my startup [Dreamboat.ai](https://dreamboat.ai), built Engagebud, Influencerbit.
+Earlier: co-founded [Dreamboat.ai](https://dreamboat.ai) (LLMOps, raised $100K) and built EngageBud / Influencerbit (Shopify growth, backend past 13M+ users).
 
-You can talk to me about AI, new ideas, life, or anything else.
+You can talk to me about AI agents, backend, new ideas, or anything else.
 
 [Say Hi on X](https://x.com/onlyoneaman)
